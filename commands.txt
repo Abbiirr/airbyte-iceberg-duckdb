@@ -1,0 +1,1 @@
+kubectl port-forward -n airbyte-v2 pod/airbyte-server-6846bc5b4c-zb7vv 8100:8001 --address 0.0.0.0
